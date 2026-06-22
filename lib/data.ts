@@ -28,3 +28,4 @@ export const SUGGESTED_PROMPTS = [
   'Why does the sky look blue?',
   'How does a hashmap work?',
 ];
+// good enough
